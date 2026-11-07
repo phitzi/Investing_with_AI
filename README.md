@@ -6,11 +6,11 @@ This repo is a work in progress, and the approach will change as I learn what wo
 
 ## Articles
 
-Each article has its own folder under [articles/](articles) with its prompts and written rules, and a link to where it is published.
+Each article has its own folder under [publications/](publications) with its prompts and written rules, and a link to where it is published.
 
 | # | Article | Published at | Prompts and rules |
 |---|---|---|---|
-| 1 | I Backtested the Golden Cross Without Writing a Line of Python | Medium (link coming soon) | [articles/ma-crossover-101](articles/ma-crossover-101) |
+| 1 | I Backtested the Golden Cross Without Writing a Line of Python | Medium (link coming soon) | [publications/ma-crossover-101](publications/ma-crossover-101) |
 
 New articles are added here as they are published, each with a link to its published version (Medium, EODHD Academy or elsewhere).
 
