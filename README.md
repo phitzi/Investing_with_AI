@@ -10,7 +10,7 @@ Each article has its own folder under [publications/](publications) with its pro
 
 | # | Article | Published at | Prompts and rules |
 |---|---|---|---|
-| 1 | I Backtested the Golden Cross Without Writing a Line of Python | [Medium](https://medium.com/@phitzi/i-backtested-the-golden-cross-without-writing-a-line-of-python-myself-45303c1e18de) | [publications/ma-crossover-101](publications/ma-crossover-101) |
+| 1 | I Backtested the Golden Cross Without Writing a Line of Python (myself) | [Medium](https://medium.com/@phitzi/i-backtested-the-golden-cross-without-writing-a-line-of-python-myself-45303c1e18de) | [publications/ma-crossover-101](publications/ma-crossover-101) |
 
 New articles are added here as they are published, each with a link to its published version (Medium, EODHD Academy or elsewhere).
 
