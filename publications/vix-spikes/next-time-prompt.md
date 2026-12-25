@@ -1,5 +1,7 @@
 # Prompt for next time
 
+Lightly edited.
+
 Claude's answer to prompt 8, 2026-12-09. Machine- and study-specific lines are tagged inside.
 
 ```text
@@ -22,15 +24,13 @@ FOLDER AND ENVIRONMENT
   pandas-market-calendars 5.7.1.
 - [MACHINE] Windows with PowerShell. Norton scans encrypted traffic, so uv fails
   with "invalid peer certificate: UnknownIssuer". Fix: add --system-certs. Do
-  not turn certificate checking off. Norton can read request addresses,
-  including the key, so tell me about this.
+  not turn certificate checking off.
 
 DATA SOURCE AND FETCHING
 - EODHD API, called directly from scripts, not through MCP tools.
 - The key is in the environment variable EODHD_API_TOKEN. Never print it. No
   error or log may ever contain the key or a web address that includes it.
-- Why this needs care: EODHD takes the key in the web address, so ordinary
-  network errors can leak it. Send every request through one helper that
+- Send every request through one helper that
   catches all exceptions and raises a new one with only the endpoint name and
   status code or error type, without chaining the original. Never print
   response bodies. Test it with fake and malformed keys before using the real one.
@@ -44,8 +44,7 @@ DATA CHECKS
   values, high/low consistency, big one-day moves, unchanged values.
 - Compare dates with the exchange's own trading calendar, in both directions.
 - Check whether today's row is a finished day.
-- [ANALYSIS] The VIX had 35 rows on days the New York exchange was closed and
-  was missing 1991-03-01. After SPY starts, VIX-only dates are dropped before
+- [ANALYSIS] The two files do not share every date. After SPY starts, VIX-only dates are dropped before
   any calculation, which changes how the next day's rise is measured.
 
 DEFINITIONS [ANALYSIS]

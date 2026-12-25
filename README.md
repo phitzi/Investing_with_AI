@@ -22,7 +22,7 @@ New articles are added here as they are published, each with a link to its publi
 ## What is not here
 
 - **No code.** The assistant writes its own scripts each time, so a new session will not give identical code, but should reach a similar result.
-- **No data files.** The examples use the [EODHD](https://eodhd.com) API, whose data is licensed, so I do not redistribute it.
+- **No data files.** The examples use the [EODHD API](https://eodhd.com), whose data is licensed, so I do not redistribute it.
 
 ## Disclaimer
 

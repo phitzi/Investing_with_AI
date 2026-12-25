@@ -24,7 +24,7 @@ Unless you read the scripts, you are still trusting the assistant's code. If the
 
 ## Lessons from my first run
 
-- An instruction is not a check. "Never print the key" did not stop the key appearing in an error message.
+- An instruction is not a check. Test that error messages cannot expose secrets.
 - Files can be written outside the project folder without being asked.
 - A one-day difference in timing changed one result by about 9%. Write the timing convention down.
 - A large single-day move deserves a cross-check against a second series before you trust it.
